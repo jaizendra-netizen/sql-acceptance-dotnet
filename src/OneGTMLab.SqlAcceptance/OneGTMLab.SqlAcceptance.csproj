@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RollForward>Major</RollForward>
+    <Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>sqlaccept</ToolCommandName>
+    <PackageId>OneGTMLab.SqlAcceptance</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>OneGTMLab</Authors>
+    <Company>OneGTMLab</Company>
+    <Description>Sales acceptance of marketing handed leads from a CSV: accepted, rejected and pending, acceptance rate, days to a decision, and the same per source. .NET library and the sqlaccept command. Offline, no dependencies.</Description>
+    <PackageTags>sales-qualified-lead;sql;lead-handoff;sales-marketing-alignment;gtm;onegtmlab</PackageTags>
+    <PackageProjectUrl>https://www.onegtmlab.dev/glossary/sales-qualified-lead</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/jaizendra-netizen/sql-acceptance-dotnet</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <Copyright>Copyright (c) 2026 OneGTMLab</Copyright>
+  </PropertyGroup>
+  <ItemGroup><None Include="..\..\README.md" Pack="true" PackagePath="\" /></ItemGroup>
+</Project>

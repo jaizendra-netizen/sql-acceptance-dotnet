@@ -1,0 +1,10 @@
+{
+  "name": "OneGTMLab.SqlAcceptance",
+  "description": ".NET library and dotnet tool: how many leads sales accepted or rejected after handover, acceptance rate and days to decision, overall and by source, from a CSV.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
